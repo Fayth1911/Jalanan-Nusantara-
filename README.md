@@ -99,6 +99,12 @@ Currently in development. Features, gameplay mechanics, and visual elements are 
 
 📋 Changelog
 
+v0.2.8 - Main Menu Update
+
+- Added main menu.
+- Added game navigation options.
+- Improved game entry experience.
+
 v0.2.7 - Advanced Graphics Update
 
 - Generated environmental objects using procedural noise instead of cone-based shapes.
