@@ -6,6 +6,8 @@ Jalanan Nusantara adalah game simulasi berkendara berbasis web yang terinspirasi
 
 Game ini menghadirkan pengalaman berkendara dengan nuansa jalanan Indonesia, eksplorasi lingkungan, kontrol kendaraan interaktif, serta sistem kepolisian yang memberikan tantangan kepada pemain.
 
+[🚗 Play Jalanan Nusantara](https://fayth1911.github.io/Jalanan-Nusantara-/)
+
 ✨ Features
 
 - 🚗 Interactive Driving System
