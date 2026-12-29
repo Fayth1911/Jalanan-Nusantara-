@@ -1,12 +1,10 @@
-🚗 Jalanan Nusantara
+[🚗 Play Jalanan Nusantara](https://fayth1911.github.io/Jalanan-Nusantara-/)
 
 Explore Indonesia's streets. Drive your way.
 
 Jalanan Nusantara adalah game simulasi berkendara berbasis web yang terinspirasi dari Car Driving Indonesia (CDID) di Roblox dan sistem Wanted Level dari Grand Theft Auto (GTA).
 
 Game ini menghadirkan pengalaman berkendara dengan nuansa jalanan Indonesia, eksplorasi lingkungan, kontrol kendaraan interaktif, serta sistem kepolisian yang memberikan tantangan kepada pemain.
-
-[🚗 Play Jalanan Nusantara](https://fayth1911.github.io/Jalanan-Nusantara-/)
 
 ✨ Features
 
