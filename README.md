@@ -63,7 +63,7 @@ Mobile gameplay is designed for landscape orientation.
 
 📦 Version
 
-Current Version: "v0.2.5"
+Current Version: "v0.2.8"
 
 Development Stage: Early Development
 
